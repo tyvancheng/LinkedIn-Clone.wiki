@@ -1,12 +1,12 @@
 # Schema
 
-`Users`
+##`Users`
 
 
 
 Column Name | Data Type | Constraints
 -- | -- | --
-`id` | integer | not null, indexed, Primary Key
+`id` | integer | not null, indexed, primary key
 `username` | string |  not null, indexed, unique
 `email` | string |  not null, indexed, unique
 `password_digest` | string |  not null
