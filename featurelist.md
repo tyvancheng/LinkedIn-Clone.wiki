@@ -2,7 +2,7 @@
 
 LockedIn, a LinkedIn clone, is a networking application that allows users to connect with other professionals to build a online professional image.
 
-# 1. Host
+## 1. Host
 
 ## 2. New user, login/logout, and demo login (2 days)
 
