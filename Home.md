@@ -2,5 +2,5 @@ Welcome to the LinkedIn-Clone wiki!
 
 # Home
 
-* [[Users | https://github.com/tyvancheng/LinkedIn-Clone/wiki/users]]
-* Users
+* [[Feature List | https://github.com/tyvancheng/LinkedIn-Clone/wiki/featurelist]]
+* [[Schema | https://github.com/tyvancheng/LinkedIn-Clone/wiki/schema]]
