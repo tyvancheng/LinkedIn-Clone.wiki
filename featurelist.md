@@ -15,10 +15,11 @@ Users don't have access to certain features unless they're logged in (create pos
 Users that are logged in can create posts and edit existing posts
 Users have a feed of other users's posts
 
-## 4. Likes (2 days)
+## 4. Likes and Comments (2 days)
 
-Users that are logged in can leave a 'like' on a post
+Users that are logged in can leave a 'like' and/or 'comment' on a post
 The amount of likes are displayed on each post
+The comments are displayed on each post
 
 ## 5. Main page and Profile page (1 day)
 
