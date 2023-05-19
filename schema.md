@@ -34,3 +34,19 @@ updated_at | datetime | not null
 * index on `author_id`
 * `belongs_to author`
 * `has_many comments`
+
+## **`likes`**
+
+column name | data type | details
+-- | -- | --
+id | bigint | not null, primary key
+user_id | bigint | not null, indexed, foreign key
+post_id | integer | not null, indexed, foreign key
+created_at | datetime | not null
+updated_at | datetime | not null
+
+* `user_id` foreign_key to `users`
+* `post_id` foreign_key to `posts`
+* index on `[:user_id, :post_id], unique: true`
+* `belongs_to post`
+* `belongs_to user`
