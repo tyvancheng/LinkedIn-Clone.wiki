@@ -12,7 +12,7 @@ Users don't have access to certain features unless they're logged in (create pos
 
 ## 3. Posts (2 days)
 
-Users that are logged in can create posts and edit existing posts
+Users that are logged in can create posts, update and destroy existing posts
 Users have a feed of other users's posts
 
 ## 4. Likes and Comments (2 days)
