@@ -4,7 +4,7 @@
 
 Column Name | Data Type | Constraints
 -- | -- | --
-`id` | integer | not null, indexed, primary key
+`id` | integer |  not null, indexed, primary key
 `username` | string |  not null, indexed, unique
 `email` | string |  not null, indexed, unique
 `password_digest` | string |  not null
@@ -48,5 +48,20 @@ updated_at | datetime | not null
 * `user_id` foreign_key to `users`
 * `post_id` foreign_key to `posts`
 * index on `[:user_id, :post_id], unique: true`
+* `belongs_to post`
+* `belongs_to user`
+
+## **`comments`**
+
+column name | data type | details
+-- | -- | --
+id | bigint | not null, primary key
+user_id | bigint | not null, foreign key
+post_id | integer | not null, foreign key
+created_at | datetime | not null
+updated_at | datetime | not null
+
+* `user_id` foreign_key to `users`
+* `post_id` foreign_key to `posts`
 * `belongs_to post`
 * `belongs_to user`
