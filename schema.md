@@ -1,6 +1,6 @@
 # Schema
 
-## **`Users`**
+## **`users`**
 
 Column Name | Data Type | Constraints
 -- | -- | --
