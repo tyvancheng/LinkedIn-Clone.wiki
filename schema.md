@@ -21,7 +21,7 @@ Column Name | Data Type | Constraints
 * `has_many likes`
 
 
-##`posts`##
+## **`posts`**
 
 column name | data type | details
 -- | -- | --
