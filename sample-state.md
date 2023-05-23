@@ -44,6 +44,13 @@
         postId: 1,
       },
     },
+    network: {
+      1: {
+        id: 1,
+        userId: 2,
+        postId: 1,
+      },
+    },
   },
   ui: {
     loading: true/false,
