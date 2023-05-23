@@ -60,8 +60,6 @@
     login: ["Incorrect username/password combination"],
     postForm: ["Post body cannot be blank"],
   },
-  session: {
-    currentUserId: 25,
-  },
+  session: { currentUserId: 25 }
 }
 ```
