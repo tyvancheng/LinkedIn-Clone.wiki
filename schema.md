@@ -65,3 +65,13 @@ updated_at | datetime | not null
 * `post_id` foreign_key to `posts`
 * `belongs_to post`
 * `belongs_to user`
+
+## **`network`**
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, foreign key
+user_id | bigint | not null, foreign key
+
+* `user_id` foreign_key to `users`
+* `belongs_to user`
