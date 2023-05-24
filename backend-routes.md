@@ -3,7 +3,7 @@
 * ```GET /``` - ```PageController#FrontendIndex```
 ## API Endpoints
 
-### ```users```
+## ```users```
 
 * ```GET /api/users``` - returns the User Search feature and user information
 * ```POST /api/users``` - sign up
@@ -24,7 +24,8 @@
 * ```POST /api/likes``` - like a chirp
 * ```DELETE /api/likes/:id``` - unlike a chirp
 
-
+## Bonus API Endpoints
 ## ```comments```
 * ```POST /api/comments``` - create a comment
 * ```DELETE /api/comments/:id``` - delete a comment
+* ```PATCH /api/comments/:id``` - updating a comment
