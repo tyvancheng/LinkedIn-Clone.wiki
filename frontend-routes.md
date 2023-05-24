@@ -8,14 +8,14 @@ Frontend Routes
   * ```SessionForm```
 * ```/feed```
   * ```PostIndex```
-  * ```PostIndexItem```
+    * ```PostIndexItem```
 * ```/users/:userId```
   * ```ProfileComponent```
   * ```PostIndex```
-  * ```PostIndexItem```
+    * ```PostIndexItem```
 * ```/posts/new```
-  * ```ChirpForm```
-* /chirps/:chirpId
-* ChirpShow
-* /chirps/:chirpId/edit
-* ChirpForm
+  * ```PostForm```
+* ```/posts/:postId```
+  * ```PostShow```
+* ```/posts/:postId/edit```
+  * ```PostForm```
