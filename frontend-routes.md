@@ -10,18 +10,18 @@ Frontend Routes
   * ```PostIndex```
     * ```PostIndexItem```
       * ```LikeForm```
-      * ```CommentForm```
+      * ```CommentForm``` *Bonus Feature*
 * ```/users/:userId```
   * ```ProfileComponent```
   * ```PostIndex```
     * ```PostIndexItem```
       * ```LikeForm```
-      * ```CommentForm```
+      * ```CommentForm``` *Bonus Feature*
 * ```/posts/new```
   * ```PostForm```
 * ```/posts/:postId```
   * ```PostShow```
     * ```LikeForm```
-    * ```CommentForm```
+    * ```CommentForm``` *Bonus Feature*
 * ```/posts/:postId/edit```
   * ```PostForm```
