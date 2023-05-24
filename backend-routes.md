@@ -24,6 +24,7 @@
 * ```POST /api/likes``` - like a chirp
 * ```DELETE /api/likes/:id``` - unlike a chirp
 
+
 ## ```comments```
 * ```POST /api/comments``` - create a comment
 * ```DELETE /api/comments/:id``` - delete a comment
