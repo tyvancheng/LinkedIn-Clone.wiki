@@ -2,7 +2,7 @@ Frontend Routes
 
 * /
 * Splash
-* */login
+* * /login
 * SessionForm
 * /signup
 * SessionForm
