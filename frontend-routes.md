@@ -1,7 +1,7 @@
 Frontend Routes
-```
-* /
-  * Splash
+
+* ```/```
+  * ```Splash```
 * /login
 * SessionForm
 * /signup
@@ -19,4 +19,3 @@ Frontend Routes
 * ChirpShow
 * /chirps/:chirpId/edit
 * ChirpForm
-```
