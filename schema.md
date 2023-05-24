@@ -51,6 +51,18 @@ updated_at | datetime | not null
 * `belongs_to post`
 * `belongs_to user`
 
+## **`network`**
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, foreign key
+user_id | bigint | not null, foreign key
+
+* `user_id` foreign_key to `users`
+* `belongs_to user`
+
+# Bonus Feature
+
 ## **`comments`**
 
 column name | data type | details
@@ -66,12 +78,4 @@ updated_at | datetime | not null
 * `belongs_to post`
 * `belongs_to user`
 
-## **`network`**
 
-column name | data type | details
--- | -- | --
-id | integer | not null, foreign key
-user_id | bigint | not null, foreign key
-
-* `user_id` foreign_key to `users`
-* `belongs_to user`
