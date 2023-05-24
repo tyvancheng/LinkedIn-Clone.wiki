@@ -9,13 +9,19 @@ Frontend Routes
 * ```/feed```
   * ```PostIndex```
     * ```PostIndexItem```
+      * ```LikeForm```
+      * ```CommentForm```
 * ```/users/:userId```
   * ```ProfileComponent```
   * ```PostIndex```
     * ```PostIndexItem```
+      * ```LikeForm```
+      * ```CommentForm```
 * ```/posts/new```
   * ```PostForm```
 * ```/posts/:postId```
   * ```PostShow```
+    * ```LikeForm```
+    * ```CommentForm```
 * ```/posts/:postId/edit```
   * ```PostForm```
