@@ -5,21 +5,25 @@
 
 ### ```users```
 
-* ```GET /api/users``` - returns the user information of displayed chirps and for the User Search feature
+* ```GET /api/users``` - returns the User Search feature and user information
 * ```POST /api/users``` - sign up
-## session
+## ```session```
 
 * ```GET /api/session``` - restore session
-* ```POST /api/session``` - log in
-* ```DELETE /api/session``` - log out
-## chirps
+* ```POST /api/session``` - login
+* ```DELETE /api/session``` - logout
+## ```posts```
 
-* ```GET /api/chirps``` - returns relevant chirps (filtered by data/params)
-* ```GET /api/chirps/:id``` - returns chirp
-* ```POST /api/chirps``` - creates a chirp
-* ```PATCH /api/chirps/:id``` - edit a chirp
-* ```DELETE /api/chirps/:id``` - remove a chirp
-## likes
+* ```GET /api/posts``` - returns relevant posts, filtered by params
+* ```GET /api/posts/:id``` - returns post
+* ```POST /api/posts ``` - creates a post
+* ```PATCH /api/posts/:id``` - edit a post
+* ```DELETE /api/posts/:id``` - remove a post
+## ```likes```
 
 * ```POST /api/likes``` - like a chirp
 * ```DELETE /api/likes/:id``` - unlike a chirp
+
+## ```comments```
+* ```POST /api/comments``` - create a comment
+* ```DELETE /api/comments/:id``` - delete a comment
