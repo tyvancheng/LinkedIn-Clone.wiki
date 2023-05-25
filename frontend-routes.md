@@ -2,13 +2,13 @@ Frontend Routes
 
 * ```/```
   * ```Splash```
-    * ```NavBar```
     * ```SignIn```
 * ```/login```
   * ```SessionForm```
 * ```/signup```
   * ```SessionForm```
 * ```/feed```
+  * ```NavBar```
   * ```PostIndex```
     * ```PostIndexItem```
       * ```LikeForm```
